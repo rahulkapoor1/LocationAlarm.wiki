@@ -20,4 +20,8 @@ Two separate processes will execute in background. One is responsible to save lo
 
 <a href="https://ibb.co/eSDt4U"><img src="https://preview.ibb.co/hm6D4U/location.png" alt="location" border="0"></a><br /><br />
 
+## Alarm Manager - 
 
+Idea is to make repeat alarms and also need to alter <b>wake up<b> time in a case of Doze Mode, as in Doze Mode each application get Alarm trigger after atleast 9 minutes. So, we have to use - setExactAndAllowWhileIdle for Marshmallow and above to handle background services properly.
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/b3mD4U/doze.png" alt="doze" border="0"></a><br /><a target='_blank' href='https://aluminumsulfate.net/aluminum-oxide'>aluminum chemical symbol</a><br />
